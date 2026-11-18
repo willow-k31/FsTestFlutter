@@ -1,0 +1,18 @@
+<svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2221_9113)">
+<path d="M4.98427 3.14282H2.42871C1.87643 3.14282 1.42871 3.59054 1.42871 4.14282V10.1428C1.42871 10.6951 1.87643 11.1428 2.42871 11.1428H9.57157C10.1239 11.1428 10.5716 10.6951 10.5716 10.1428V4.14282C10.5716 3.59054 10.1239 3.14282 9.57157 3.14282H7.26998" stroke="#6C7883"/>
+<ellipse cx="6.11695" cy="2.37403" rx="1.4026" ry="1.4026" stroke="#6C7883"/>
+<path d="M6.1167 3.77661L6.1167 4.77661" stroke="#6C7883" stroke-linecap="round"/>
+<path d="M4.06152 5.69995L3.06152 6.69995" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M5.36816 5.69995L3.36816 7.69995" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M6.6748 5.69995L4.5 7.87476" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M8.05518 5.69995L5.67549 7.99995" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M9 5.98804L7 7.98804" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M9 7.29492L8.28828 8.00013" stroke="#6C7883" stroke-width="0.5" stroke-linecap="round"/>
+</g>
+<defs>
+<clipPath id="clip0_2221_9113">
+<rect width="12" height="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

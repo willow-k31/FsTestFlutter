@@ -1,0 +1,52 @@
+name: design_system
+description: 리포트 퍼블 — 허브(library-hub 11-13) 토큰 · 컴포넌트 + 리포트 화면 뷰
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app/appbar/
+    - assets/app/footer/
+    - assets/app/icons/
+    - assets/app/input/
+    - assets/app/nav/
+    - assets/app/picker/
+    - assets/app/row/
+    - assets/app/row_list/
+    - assets/app/row_card/
+    - assets/app/report/
+    - assets/app/scorecard/
+    - assets/app/toggle/
+    - assets/app/venue/
+    - assets/app/video/
+    - assets/icons/container/
+    - assets/images/popup/
+    - assets/images/img/
+    - assets/images/illust/
+    - assets/images/bg/
+    - assets/images/logo/
+  fonts:
+    - family: SpoqaHanSansNeo
+      fonts:
+        - asset: assets/fonts/SpoqaHanSansNeo-Light.ttf
+          weight: 300
+        - asset: assets/fonts/SpoqaHanSansNeo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/SpoqaHanSansNeo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SpoqaHanSansNeo-Bold.ttf
+          weight: 700
