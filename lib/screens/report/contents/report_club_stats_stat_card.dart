@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../../components/card/app_card.dart';
 import '../../../theme/app_tokens.dart';
+import 'report_selectable_ink.dart';
 import '../report_analysis_view.dart';
 
 /// 기록 카드 한 칸 — 4열용 (Figma report/statisticsCard · state true/false)
@@ -38,10 +38,10 @@ class ReportClubStatsStatCard extends StatelessWidget {
         color: isSelected ? AppColors.actionPrimary : AppColors.actionSecondary,
         borderRadius: BorderRadius.circular(AppRadius.md),
       ),
-      // ── 인터랙션 시작: 카드 리플 (motion-ripple · 허브 AppCardInk) ──
-      child: AppCardInk(
+      // ── 인터랙션 시작: 고르는 카드 리플 (리플 색이 고른 상태를 따라감 — report_selectable_ink.dart) ──
+      child: ReportSelectableInk(
+        isSelected: isSelected,
         onTap: onTap,
-        splashColor: isSelected ? AppRipple.onBrand : AppRipple.onLight,
         padding: const EdgeInsets.symmetric(vertical: AppSpacing.paddingCardXs),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -73,7 +73,7 @@ class ReportClubStatsStatCard extends StatelessWidget {
           ],
         ),
       ),
-      // ── 인터랙션 끝: 카드 리플 ──
+      // ── 인터랙션 끝: 고르는 카드 리플 ──
     );
   }
 }
