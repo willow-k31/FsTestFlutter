@@ -21,6 +21,9 @@ class ReportAnalysisCountItem extends StatelessWidget {
             decoration: BoxDecoration(
               color: data.dotColor,
               shape: BoxShape.circle,
+              border: data.dotBorderColor == null
+                  ? null
+                  : Border.all(color: data.dotBorderColor!),
             ),
           ),
           const SizedBox(width: AppSpacing.gapContentsXl),

@@ -1,6 +1,7 @@
+import 'package:flutter/painting.dart';
+
 import '../../components/chips/app_chips.dart';
 import '../../theme/app_tokens.dart';
-import 'report_analysis_donut.dart';
 import 'report_analysis_view.dart';
 
 /// 기록 분석 시안 예시 값 — Figma 02.0.CategoryHome_Report_Analysis_* (카드 6칸 = 상태 6개)
@@ -97,13 +98,15 @@ class ReportAnalysisSamples {
     String name,
     String value, [
     String? unit,
-    bool hasDot = false,
+    Color? dot,
+    Color? dotBorder,
   ]) => ReportAnalysisCountData(
     nameText: name,
     valueText: value,
     unitText: unit,
-    // 시안: 점 색이 모두 score/birdie (조각 색과 다름 — 시안 확인)
-    dotColor: hasDot ? AppColors.scoreBirdie : null,
+    // 점 색 = 그 줄의 반원 조각 색 (11-27 시안 수정)
+    dotColor: dot,
+    dotBorderColor: dotBorder,
   );
 
   /// score (37869:27429)
@@ -130,35 +133,35 @@ class ReportAnalysisSamples {
         ReportAnalysisDonutData(
           labelText: '50%',
           ratio: 0.5,
-          color: AppColors.scoreBirdie,
+          color: AppRawColors.functionalS2,
         ),
         ReportAnalysisDonutData(
           labelText: '12%',
           ratio: 0.15,
-          color: AppColors.surfaceSecondary,
+          color: AppRawColors.gray50,
         ),
         ReportAnalysisDonutData(
           labelText: '10%',
           ratio: 0.133,
-          color: reportAnalysisDonutSky,
+          color: AppRawColors.functionalS3,
         ),
         ReportAnalysisDonutData(
           labelText: '21%',
           ratio: 0.15,
-          color: AppColors.scoreDown,
+          color: AppRawColors.functionalS4,
         ),
         ReportAnalysisDonutData(
           labelText: '7%',
           ratio: 0.067,
-          color: AppColors.scoreBogey,
+          color: AppRawColors.gray300,
         ),
       ],
       countList: [
-        _count('버디 이하', '1', '회', true),
-        _count('파', '13', '회', true),
-        _count('보기', '2', '회', true),
-        _count('더블보기', '2', '회', true),
-        _count('트리플보기 이상', '0', '회', true),
+        _count('버디 이하', '1', '회', AppRawColors.functionalS2),
+        _count('파', '13', '회', AppRawColors.commonWhite, AppRawColors.gray200),
+        _count('보기', '2', '회', AppRawColors.functionalS3),
+        _count('더블보기', '2', '회', AppRawColors.functionalS4),
+        _count('트리플보기 이상', '0', '회', AppRawColors.gray300),
       ],
     ),
   );
@@ -316,24 +319,24 @@ class ReportAnalysisSamples {
         ReportAnalysisDonutData(
           labelText: '1퍼트',
           ratio: 0.5,
-          color: AppColors.contentsBrand,
+          color: AppRawColors.primaryGreen600,
           labelColor: AppColors.contentsWhite,
         ),
         ReportAnalysisDonutData(
           labelText: '2퍼트',
           ratio: 0.167,
-          color: AppColors.contentsBrandLight,
+          color: AppRawColors.primaryGreen400,
         ),
         ReportAnalysisDonutData(
           labelText: '3퍼트\n이상',
           ratio: 0.333,
-          color: AppColors.contentsBrandDisabled,
+          color: AppRawColors.primaryGreen300,
         ),
       ],
       countList: [
-        _count('1퍼트', '9', '회', true),
-        _count('2퍼트', '2', '회', true),
-        _count('3퍼트 이상', '7', '회', true),
+        _count('1퍼트', '9', '회', AppRawColors.primaryGreen600),
+        _count('2퍼트', '2', '회', AppRawColors.primaryGreen400),
+        _count('3퍼트 이상', '7', '회', AppRawColors.primaryGreen300),
       ],
     ),
   );

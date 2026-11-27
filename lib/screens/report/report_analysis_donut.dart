@@ -7,10 +7,6 @@ import '../../theme/app_tokens.dart';
 import 'report_analysis_assets.dart';
 import 'report_analysis_view.dart';
 
-/// 스코어 분포 · 퍼트 정확도에서 시안에만 있는 하늘색 조각
-// 토큰 대기: 반원 그래프 하늘색 #B4F6FF (Semantic 에 없음 — 가까운 토큰 없음)
-const reportAnalysisDonutSky = Color(0xFFB4F6FF);
-
 /// 반원 그래프 (Figma graph 339 × 140 › 반원 그래프 260 × 130)
 /// 왼쪽 → 위 → 오른쪽으로 조각을 이어 그림, 조각 가운데 글자 bold/h6, 아래 가운데 골프공
 class ReportAnalysisDonut extends StatelessWidget {

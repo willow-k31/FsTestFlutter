@@ -154,6 +154,7 @@ class ReportAnalysisCountData {
     required this.valueText,
     this.unitText,
     this.dotColor,
+    this.dotBorderColor,
   });
 
   /// '버디 이하' · '나의 발사각'
@@ -167,6 +168,9 @@ class ReportAnalysisCountData {
 
   /// 왼쪽 점 색 (legendDot) — null 이면 점 없음
   final Color? dotColor;
+
+  /// 점 테두리 1 (안쪽) — 흰 점(파)에만 gray/200
+  final Color? dotBorderColor;
 }
 
 /// 아래 분석 그림 종류

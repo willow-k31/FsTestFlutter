@@ -101,6 +101,15 @@ class AppRawColors {
   static const secondary1 = Color(0xFFFF9D88); // 달력 Rest dot1
   static const secondary4 = Color(0xFF8CD6FF); // 달력 Rest dot2
   static const primaryGreen900 = Color(0xFF188343); // 진행 예정 D-day
+  // 기록분석 반원 그래프 조각 · 기록 줄 점 (11-27 시안 컬러 수정)
+  static const functionalS2 = Color(0xFFFFD9D0);
+  static const functionalS3 = Color(0xFFB4F6FF);
+  static const functionalS4 = Color(0xFF8CD6FF);
+  static const gray50 = Color(0xFFF6F8F9);
+  static const gray200 = Color(0xFFD0D7DC); // 흰 점 테두리
+  static const commonWhite = Color(0xFFFFFFFF);
+  static const primaryGreen300 = Color(0xFFA7E4BF);
+  static const primaryGreen600 = Color(0xFF22BB5F);
 }
 
 /// radius/*
