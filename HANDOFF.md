@@ -250,3 +250,5 @@ dart analyze              # flutter analyze 는 한글 경로에서 analysis ser
 flutter test test/golden  # 골든 63장
 flutter run -d chrome -t preview/lib/main.dart
 ```
+
+웹 미리보기: https://willow-k31.github.io/FsTestFlutter/ — main 에 푸시하면 `.github/workflows/pages.yml` 이 웹을 빌드해 gh-pages 브랜치에 올림 (1~2분 뒤 반영)

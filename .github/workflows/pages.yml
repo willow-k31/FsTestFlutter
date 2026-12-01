@@ -1,0 +1,35 @@
+# main 에 푸시하면 미리보기 앱(preview/lib/main.dart)을 웹으로 빌드해 gh-pages 브랜치에 올린다.
+# 주소: https://willow-k31.github.io/FsTestFlutter/
+name: Web preview (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.44.2
+          cache: true
+      - run: flutter pub get
+      - run: flutter build web -t preview/lib/main.dart --release --no-tree-shake-icons --base-href /FsTestFlutter/
+      - run: touch build/web/.nojekyll
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: build/web
+          publish_branch: gh-pages
+          force_orphan: true
