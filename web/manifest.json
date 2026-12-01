@@ -1,11 +1,11 @@
 {
-    "name": "design_system",
-    "short_name": "design_system",
+    "name": "FS 리포트 프로토타입",
+    "short_name": "FS 리포트",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "프렌즈스크린 리포트 메뉴 퍼블리시 미리보기",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
