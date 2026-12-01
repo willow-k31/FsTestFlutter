@@ -1,0 +1,16 @@
+<svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<path d="M25.2704 12.0759L24.1758 17.7893C24.1758 17.7893 23.72 19.4036 22.7704 21.0759C22.3498 21.8168 21.7805 22.6123 21.2132 23.3387C19.8752 25.0522 18.9015 27.0504 18.6561 29.2104L18.3721 31.7096L15.4804 38.9966" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M37.368 13.0759L23.8889 18.9389L7.51172 25.9287" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M12.8705 12.5759L23.6791 18.9587L31.2921 25.9287" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M35.1997 19.0244C25.0461 19.0244 20.8533 19.0244 10.6997 19.0244" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M31.2979 25.9189C21.1442 25.9189 16.9515 25.9189 6.79785 25.9189" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M31.3154 25.8935L18.5295 31.6284L3.33447 38.8486" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M8.20961 25.919L18.3758 31.698L28.0386 38.5535" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+<path d="M29.5093 31.7379C19.3557 31.7379 16.9515 31.6492 6.79785 31.6492" stroke="#101214" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 1.5"/>
+</g>
+<path d="M28.2702 10.7578H39.2702L38.2241 15.9884C37.841 17.9038 36.8279 19.6267 35.504 21.0629C34.2579 22.4146 32.7878 24.2245 32.0454 25.9215C30.6104 29.2016 30.688 30.6448 30.5842 34.2263L28.994 39.2432M20.7702 10.7578H13.0884L11.8962 16.7191C11.6046 18.1768 10.9487 19.5338 10.0962 20.7516C9.18939 22.047 8.00203 23.911 7.10202 25.9215C6.0445 28.2839 6.74772 33.4235 6.74772 33.4235L2.72986 39.4241" stroke="#6C7883" stroke-width="2" stroke-linejoin="round"/>
+<path d="M39.2693 10.7578V27.1215L33.8603 34.1738L29.0824 39.66L2.82324 39.2432" stroke="#6C7883" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="24.6791" cy="7.48502" rx="4.90909" ry="4.90909" stroke="#6C7883" stroke-width="2"/>
+<path d="M24.6792 12.394L24.6792 15.5758" stroke="#6C7883" stroke-width="2" stroke-linecap="round"/>
+</svg>
